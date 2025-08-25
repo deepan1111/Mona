@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import img1 from "../assets/abc.webp"
-
+import ch from "../assets/sar1.webp"
+import c from "../assets/c.webp"
+import dothi from "../assets/dothi.jpg"
 const Collections = () => {
   // Sample data (replace with API later)
   const products = [
@@ -20,7 +22,7 @@ const Collections = () => {
       price: 1200,
       color: "Blue",
       fabric: "Cotton",
-      img: img1,
+      img: c,
     },
     {
       id: 3,
@@ -29,7 +31,7 @@ const Collections = () => {
       price: 1800,
       color: "Green",
       fabric: "Cotton",
-      img: img1,
+      img: ch,
     },
     {
       id: 4,
@@ -38,7 +40,7 @@ const Collections = () => {
       price: 900,
       color: "White",
       fabric: "Cotton",
-      img: img1,
+      img: dothi,
     },
   ];
 

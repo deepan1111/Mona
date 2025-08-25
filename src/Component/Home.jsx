@@ -11,7 +11,9 @@ import Wishlist from "./wishlist";
 import Pdp from "./pdp";
 import img1 from "../assets/abc.webp"
 import image1 from "../assets/premium-quality-cotton-kurti-manufacturers-in-chennai-2025-06-10_09_57_44 (1).jpeg"
-
+import a1 from "../assets/a1.jpg"
+import r from "../assets/R.png"
+import k from "../assets/kid.jpg"
 const Home = () => {
   const [open, setOpen] = useState(false);
   const navigate = useNavigate();
@@ -24,7 +26,7 @@ const Home = () => {
     {
       title: "Festive Sarees",
       discount: "40% OFF",
-      img: image1,
+      img: img1,
     },
     {
       title: "Designer Kurtis",
@@ -34,7 +36,7 @@ const Home = () => {
     {
       title: "Men’s Ethnic Wear",
       discount: "50% OFF",
-      img: image1,
+      img: r,
     },
   ];
 
@@ -48,17 +50,17 @@ const Home = () => {
     {
       name: "Designer Kurti",
       price: "₹1,299",
-      img: img1,
+      img: a1,
     },
     {
       name: "Men’s Ethnic Jacket",
       price: "₹1,999",
-      img: img1,
+      img: r,
     },
     {
       name: "Kids Festive Wear",
       price: "₹1,199",
-      img: img1,
+      img: k,
     },
   ];
 
