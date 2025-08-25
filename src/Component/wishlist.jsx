@@ -37,7 +37,7 @@ const Wishlist = () => {
           <h2 className="text-3xl md:text-4xl font-bold">Wishlist ❤️</h2>
           <div className="flex gap-2">
             <button className="px-4 py-2 rounded-lg bg-[#f8b500] text-[#4b1e1e] font-semibold hover:opacity-90 transition">
-              Share Wishlist
+              Share Wishlist !
             </button>
             <button className="px-4 py-2 rounded-lg border border-white hover:bg-white hover:text-[#4b1e1e] transition">
               Clear All
